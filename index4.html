@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maremanda Divyashree | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      background: linear-gradient(rgba(2,6,23,0.75), rgba(2,6,23,0.85)),
+        url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');
+      background-size: cover;
+      background-position: center;
+    }
+    header h1 { font-size: 3rem; color: #38bdf8; }
+    header p { font-size: 1.2rem; max-width: 700px; margin: 1rem auto; }
+    .btn { display: inline-block; margin-top: 1.5rem; padding: 0.75rem 2rem; background: #38bdf8; color: #020617; border-radius: 30px; text-decoration: none; font-weight: 600; }
+    section { padding: 4rem 10%; }
+    h2 { font-size: 2.2rem; color: #38bdf8; margin-bottom: 1.5rem; }
+    .about, .skills, .projects, .contact { background: #020617; margin-bottom: 2rem; border-radius: 20px; padding: 3rem; }
+    .skills-grid, .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+    .card { background: #0f172a; padding: 1.5rem; border-radius: 16px; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-8px); }
+    footer { text-align: center; padding: 2rem; color: #94a3b8; }
+    a { color: #38bdf8; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Maremanda Divyashree</h1>
+    <p>Aspiring Software Engineer | Passionate about Building Clean & Scalable Applications</p>
+    <a href="#contact" class="btn">Get In Touch</a>
+  </div>
+</header>
+
+<section class="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Computer Science Engineering student at Malla Reddy University, Hyderabad, with a strong foundation in web technologies, databases, and core Java concepts. I enjoy transforming ideas into real-world applications through clean code and user-friendly design. I am continuously improving my skills and actively seeking internship or entry-level opportunities in the IT industry.
+  </p>
+</section>
+
+<section class="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="card">HTML5 & CSS3</div>
+    <div class="card">JavaScript</div>
+    <div class="card">Core Java (OOP, Basics)</div>
+    <div class="card">SQL & Databases</div>
+    <div class="card">Git & GitHub</div>
+    <div class="card">Responsive Web Design</div>
+  </div>
+</section>
+
+<section class="projects">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <div class="card">
+      <h3>Food Delivery Web Application</h3>
+      <p>Developed a responsive food delivery platform with user-friendly UI, menu listings, and cart functionality.</p>
+    </div>
+    <div class="card">
+      <h3>To-Do List Application</h3>
+      <p>Created a task management web application that allows users to add, edit, mark complete, and delete tasks with a clean and intuitive interface.</p>
+    </div>
+    <div class="card">
+      <h3>Smart Home Project</h3>
+      <p>Designed a web-based smart home interface showcasing automation concepts and controls.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:maremanda.divyashree@gmail.com">maremanda.divyashree@gmail.com</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/maremanda-divyashree-8b94b9345" target="_blank">View Profile</a></p>
+  <p>GitHub: <a href="https://github.com/DIVYA2005-HP" target="_blank">github.com/DIVYA2005-HP</a></p>
+</section>
+
+<footer>
+  <p>© 2026 Maremanda Divyashree. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
